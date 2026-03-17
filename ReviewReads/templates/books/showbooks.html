@@ -1,0 +1,12 @@
+
+<h1>show all Books </h1>
+<ul>
+      {% for book in var %}
+        <li>
+               <a href='/books/{{book.id}}'>
+                      {{book}}
+            </a>
+      </li>
+     {% endfor %}
+
+</ul>
